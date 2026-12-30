@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "slotswap",
+  "version": "${version}",
+  "name": "Slot Swap (UNOFFICIAL)",
+  "description": "Hold alt to scroll upward from the hotbar into the inventory",
+  "authors": [
+    "TurtleArmyMc"
+  ],
+  "contributors": [
+    "KosmX", "JustHari01"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/slot-swap",
+    "sources": "https://github.com/JustHari01/Slot-Swap-1.21.1-Fabric-Port"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/slotswap/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.turtlearmymc.slotswap.SwapManager"
+    ]
+  },
+  "mixins": [
+    "slotswap.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {},
+  "custom": {
+    "modmenu:clientsideOnly": true
+  }
+}

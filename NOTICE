@@ -1,0 +1,5 @@
+Slot Swap by TurtleArmyMc, with contributions by KosmX.
+https://github.com/TurtleArmyMc/Slot-Swap/tree/7fcf7b8b81a2bcf5cc27db5a40776333c471a0d3
+Modified by JustHari01 on 2026-12-31 for Fabric 1.21.1.
+Changes include client-only loading, Java 21, scroll delta handling and build configuration.
+LGPL-3.0-only. See LICENSE and COPYING.
